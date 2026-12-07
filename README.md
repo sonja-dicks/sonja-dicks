@@ -1,4 +1,28 @@
-## Hi there 👋
+# Hi, I’m Sonja Dicks
+
+### Recruitment Advisor at ITonlinelearning
+
+I support UK candidates as they prepare for new career opportunities. With over 20 years of experience in administration and operations, I bring a practical, organised and people-focused approach to recruitment support.
+
+### How I help
+
+- Create ATS-friendly CVs and tailored cover letters
+- Improve LinkedIn profiles
+- Support targeted job searches and applications
+- Conduct mock interviews and develop interview preparation packs
+- Track applications and provide ongoing guidance
+
+### Tools I use
+
+HubSpot | Microsoft Teams | Calendly | JobScan | Microsoft Office
+
+### Employer’s UK office
+
+ITonlinelearning  
+1st Floor Front Suite, Unit 10, Conqueror Court  
+Vellum Drive, Sittingbourne, Kent, ME10 5BH
+
+Website: https://www.itonlinelearning.com
 
 <!--
 **sonja-dicks/sonja-dicks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
