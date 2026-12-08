@@ -38,3 +38,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Selected work
+
+- [ATS-friendly UK CV checklist](./ats-cv-checklist.md)
