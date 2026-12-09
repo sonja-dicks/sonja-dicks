@@ -56,3 +56,4 @@ Here are some ideas to get you started:
 - [Recruitment website](https://sonjadicks.wixsite.com/sonja-dicks-recruitm)
 - [LinkedIn](https://www.linkedin.com/in/sonja-dicks-504654227/)
 - [Meet me: short introduction video](https://drive.google.com/file/d/1fvuKEE-jYwRezEdVPyvt1CQCiKTmubfF/view)
+- - [View my CV (PDF)](./Sonja-Dicks-Full-CV.pdf)
