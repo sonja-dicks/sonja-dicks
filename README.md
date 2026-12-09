@@ -40,5 +40,19 @@ Here are some ideas to get you started:
 -->
 ## Selected work
 
-- [ATS-friendly UK CV checklist](./ats-cv-checklist.md)
-- - [Mock interview practice guide](./mock-interview-guide.md)
+## Selected projects
+
+- [Verified First-Role Platform](https://sonjadicks.wixsite.com/sonja-dicks-recruitm/case-study-verified-first-role-platform) | A proposal I researched and designed to help UK job seekers check role fit and sponsorship evidence before applying.
+- **Memorial event coordination** | Planned the work, coordinated contributors and managed approvals and deadlines to deliver the event materials.
+
+## Recruitment resources
+
+- [ATS-friendly UK CV checklist](./ats-cv-checklist.md.)
+- [Mock interview practice guide](./mock-interview-guide.md)
+
+## Find me online
+
+- [Professional portfolio](https://calm-sea-portfolio.lovable.app/)
+- [Recruitment website](https://sonjadicks.wixsite.com/sonja-dicks-recruitm)
+- [LinkedIn](https://www.linkedin.com/in/sonja-dicks-504654227/)
+- [Meet me: short introduction video](https://drive.google.com/file/d/1fvuKEE-jYwRezEdVPyvt1CQCiKTmubfF/view)
