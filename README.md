@@ -42,7 +42,7 @@ Here are some ideas to get you started:
 
 ## Selected projects
 
-- [Verified First-Role Platform](https://sonjadicks.wixsite.com/sonja-dicks-recruitm/case-study-verified-first-role-platform) | A proposal I researched and designed to help UK job seekers check role fit and sponsorship evidence before applying.
+- [Verified First-Role Platform](https://github.com/sonja-dicks/verified-first-role-platform) — A proposal to help job seekers check role fit and sponsorship before applying.
 - **Memorial event coordination** | Planned the work, coordinated contributors and managed approvals and deadlines to deliver the event materials.
 
 ## Recruitment resources
