@@ -44,6 +44,7 @@ Here are some ideas to get you started:
 
 - [Verified First-Role Platform](https://github.com/sonja-dicks/verified-first-role-platform) — A proposal to help job seekers check role fit and sponsorship before applying.
 - **Memorial event coordination** | Planned the work, coordinated contributors and managed approvals and deadlines to deliver the event materials.
+- [Together We Care](./together-we-care.md) | Led a workplace support initiative across South Africa and the UK, coordinating contributions, delivery and the final report.
 
 ## Recruitment resources
 
