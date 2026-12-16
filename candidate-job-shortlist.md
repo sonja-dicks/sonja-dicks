@@ -4,6 +4,5 @@ Put the strongest matches first. Verify the application link, deadline and work 
 
 | Role and application link | Location and deadline | Why it fits | Check before applying |
 | --- | --- | --- | --- |
-| [Example role]| [Community and Methods Co-ordinator, Cochrane](https://www.cochrane.org/about-us/news/community-and-methods-co-ordinator) | Remote-first with some travel. Listed closing date: 3 Jan 2027. | Fictional candidate: coordinated a research working group and followed up on contributors’ actions. | Check whether the candidate can demonstrate hands-on systematic review experience. |) | [Location / date and time zone] | [One requirement you can evidence] | [One point to confirm] |
-
+| [Community and Methods Co-ordinator, Cochrane](https://www.cochrane.org/about-us/news/community-and-methods-co-ordinator) | Remote-first with some travel. Listed closing date: 3 Jan 2027. | Fictional candidate: coordinated a research working group and followed up on contributors’ actions. | Check whether the candidate can demonstrate hands-on systematic review experience. |
 After applying, record the link, date and next action in your private tracker.
