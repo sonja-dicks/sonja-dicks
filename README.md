@@ -49,6 +49,7 @@ Here are some ideas to get you started:
 
 - [ATS-friendly UK CV checklist](./ats-cv-checklist.md.)
 - [Mock interview practice guide](./mock-interview-guide.md)
+- [Candidate job shortlist](./candidate-job-shortlist.md)
 
 ## Find me online
 
