@@ -15,3 +15,11 @@ Tell me about a time you had to manage competing priorities. How did you decide 
 - [ ] I answered the question directly.
 - [ ] I explained my own actions and the result.
 - [ ] I connected the example to the role.
+
+## Follow-up questions
+
+- Why did you choose that approach?
+- What did you personally contribute?
+- How did you measure or verify the outcome?
+
+Use these questions to help candidates give clear, honest and specific answers.
