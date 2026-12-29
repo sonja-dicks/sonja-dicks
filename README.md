@@ -50,6 +50,8 @@ Here are some ideas to get you started:
 - [ATS-friendly UK CV checklist](./ats-cv-checklist.md.)
 - [Mock interview practice guide](./mock-interview-guide.md)
 - [Candidate job shortlist](./candidate-job-shortlist.md)
+- [Job application tracker](job-application-tracker.md)
+- [Weekly application review](weekly-application-review.md)
 
 ## Find me online
 
