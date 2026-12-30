@@ -52,7 +52,9 @@ Here are some ideas to get you started:
 - [Candidate job shortlist](./candidate-job-shortlist.md)
 - [Job application tracker](job-application-tracker.md)
 - [Weekly application review](weekly-application-review.md)
-
+- [Candidate discovery checklist](./candidate-discovery-checklist.md)
+- [LinkedIn profile review checklist](./linkedin-profile-checklist.md)
+- [Job offer review checklist](./job-offer-review-checklist.md)
 ## Find me online
 
 - [Professional portfolio](https://calm-sea-portfolio.lovable.app/)
